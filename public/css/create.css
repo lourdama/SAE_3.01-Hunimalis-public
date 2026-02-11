@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.product-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.product-card-inner {
+    display: flex;
+    gap: 40px;
+    border: 1px solid #ddd;
+    padding: 30px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.product-image-container {
+    width: 280px;
+    text-align: center;
+}
+
+.image-dropzone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.image-dropzone img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.image-dropzone span {
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+}
+
+.product-fields {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 20px 40px;
+}
+
+.field-row {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.field-row label {
+    font-size: 14px;
+    color: #222;
+    font-weight: bold;
+}
+
+.field-row input,
+.field-row select {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+.price-input {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.price-input input {
+    width: 100%;
+}
+
+.suffix {
+    font-size: 14px;
+    color: #666;
+}
+
+.submit-btn {
+    grid-column: span 2;
+    padding: 12px;
+    background-color: #2b75ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #1e58c3;
+}

@@ -1,0 +1,26 @@
+
+*** These modified files were found in JOE when it aborted on Wed Nov 26 10:29:17 2025
+*** JOE was aborted by UNIX signal 1
+
+*** File '(Unnamed)'
+/home/flemar/SAE_3.01-Hunimalis/.git/config
+
+*** File '/home/flemar/SAE_3.01-Hunimalis/.git/config'
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://Margot-FLEURY@github.com/lourdama/SAE_3.01-Hunimalis
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "margot"]
+	remote = origin
+	merge = refs/heads/margot
+	vscode-merge-base = origin/master
+
+*** File '* Startup Log *'
+Processing '/etc/joe/editorrc'...
+Processing '/etc/joe/ftyperc'...
+Finished processing /etc/joe/ftyperc
+Finished processing /etc/joe/editorrc

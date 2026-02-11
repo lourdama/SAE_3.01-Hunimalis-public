@@ -1,0 +1,55 @@
+php artisan make:model NomDuModele
+
+php artisan make:controller ProSecurityController
+
+# -- Cloner le projet
+git clone -b votreprenomenminuscule https://github.com/lourdama/SAE_3.01-Hunimalis
+
+# -- Installation et lancement
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+rm -R public/storage   
+php artisan storage:link
+php artisan migrate 
+php artisan optimize
+npm run build
+
+# -- Nettoyage et réinitialisation du cache
+php artisan optimize:clear
+php artisan route:list
+php artisan route:clear
+php artisan config:clear
+php artisan cache:clear
+
+# -- Activation du cache 
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+
+# -- Configurer ton identité Git locale
+git config --local user.email "jules.camelin@etu.univ-smb.fr"
+git config --local user.name "jules" 
+
+# -- Lancer le serveur
+php -S 0.0.0.0:XXXX -t public
+
+## -- BDD PgAdmin PostgreSQL
+# -- Search path
+SET search_path TO dev
+
+# -- Delete line
+DELETE FROM nom_de_la_table
+WHERE id = 42;
+
+# -- Vider et redemarrer a 1 une table
+TRUNCATE TABLE [nomTable] RESTART IDENTITY CASCADE;
+
+
+# -- Identifiant pour l'authentification Google
+ID Client : 527345941806-o2ku7t9ib55jr76lojs0kct22004rlqe.apps.googleusercontent.com
+
+# Pulse
+nohup php artisan pulse:check > storage/logs/pulse-check.log 2>&1 &
+nohup php artisan pulse:work > storage/logs/pulse-work.log 2>&1 &

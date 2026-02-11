@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .bg-hunimalis-dark {
+        background-color: #2d3748;
+    }
+    .bg-hunimalis-primary {
+        background-color: #4c51bf;
+    }
+}
+
+@font-face {
+  font-family: 'Font Awesome 6 Free';
+  font-display: swap; 
+  src: auto;
+}
+
+[x-cloak] { display: none !important; }

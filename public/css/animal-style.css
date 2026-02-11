@@ -1,0 +1,189 @@
+/* Reset et Base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f4f4; /* Fond gris clair pour la page */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+/* Conteneur Principal (style fenêtre modale) */
+.main-container {
+    width: 900px;
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    overflow: hidden; /* Pour que le header ne dépasse pas */
+}
+
+/* HEADER VIOLET */
+.form-header {
+    background-color: #3e3a5a; /* Couleur violet foncé de l'image */
+    color: white;
+    padding: 15px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-icon {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+/* CORPS DU FORMULAIRE */
+.form-content {
+    padding: 25px;
+}
+
+/* Titres Verts */
+.section-title, .field-label, .uppercase-title {
+    color: #7cbd76; /* Vert clair des labels */
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    font-size: 14px;
+}
+
+.uppercase-title {
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    color: #555; /* Le titre ANIMAL est souvent gris foncé */
+}
+
+/* INPUTS ET SELECTS */
+input[type="text"], 
+input[type="date"], 
+input[type="number"], 
+select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #555;
+    font-size: 14px;
+    background-color: white;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #7cbd76;
+}
+
+/* Groupe Propriétaire (Input avec icône et bouton +) */
+.input-group {
+    display: flex;
+    align-items: center;
+}
+.input-icon {
+    padding: 8px;
+    color: #7cbd76;
+}
+.btn-add {
+    background-color: #3e3a5a;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 38px; /* Ajusté à la hauteur des inputs */
+    border-radius: 4px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* SYSTEME DE GRILLE (LIGNES ET COLONNES) */
+.form-row {
+    display: flex;
+    gap: 15px; /* Espace entre les colonnes */
+    margin-bottom: 15px;
+}
+
+.form-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Tailles des colonnes */
+.four-cols .form-col { flex: 1; }
+.two-cols .form-col { flex: 1; }
+
+.small { flex: 0.5 !important; } /* Pour Sexe et Espèce */
+.medium { flex: 1.5 !important; } /* Pour Nom et Race */
+
+/* Section Date et Age */
+.date-age-row {
+    align-items: flex-end;
+}
+.date-col { flex: 2; }
+.age-col { flex: 3; }
+
+.age-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    flex-direction: column; /* Le titre reste au-dessus */
+    margin-top: 5px;
+}
+
+.checkbox-wrapper {
+    display: flex;
+    align-items: center; /* Aligne verticalement la case et le texte */
+    gap: 10px; /* Espace entre la case et le "Oui" */
+    margin-top: 5px;
+}
+
+/* Personnalisation de la case à cocher */
+input[type="checkbox"] {
+    appearance: auto;
+    width: 20px;  /* Case un peu plus grande */
+    height: 20px;
+    accent-color: #3e3a5a; /* La case devient VIOLETTE quand elle est cochée */
+    cursor: pointer;
+    margin: 0; /* Enlève les marges par défaut */
+}
+
+/* Le texte "Oui" */
+.checkbox-label {
+    font-size: 14px;
+    color: #7cbd76; /* Vert */
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* FOOTER ET BOUTON VALIDER */
+.form-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 30px;
+}
+
+.btn-save {
+    background-color: #8ce0a8; /* Vert pâle bouton */
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-save:hover {
+    background-color: #7cbd76;
+}
